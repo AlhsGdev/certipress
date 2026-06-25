@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CertiPres - Politique de Confidentialité et Traitement Biométrique</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .policy-container { max-width: 800px; margin: 120px auto 80px auto; padding: 40px; background: var(--bg-carte-glass); border: 1px solid var(--frontiere-glass); border-radius: 14px; }
+        .policy-container h1 { color: white; margin-bottom: 25px; }
+        .policy-container h2 { color: white; margin-top: 30px; margin-bottom: 15px; font-size: 20px; }
+        .policy-container p { line-height: 1.7; margin-bottom: 15px; font-size: 15px; }
+    </style>
+</head>
+<body>
+    <div class="policy-container">
+        <h1>Politique de Confidentialité et Protection des Données Faciales</h1>
+        <p><strong>Dernière mise à jour : Conakry, 25 Juin 2026</strong></p>
+        
+        <h2>1. Traitement des Données Biométriques Absolument Local</h2>
+        <p>L'application CertiPres Luxury Glass Edition intègre un moteur de traitement biométrique embarqué utilisant les bibliothèques InsightFace et MediaPipe. L'intégralité des encodages de visages (face_encoding) est calculée et mémorisée exclusivement au sein du fichier de base de données local de l'établissement client (<code>attendance.db</code>).</p>
+        <p><strong>Aucune donnée, image, flux vidéo ou empreinte numérique faciale n'est extraite, transférée ou transmise vers un serveur cloud tiers ou vers l'éditeur de l'application.</strong> Le contrôle de présence s'effectue en circuit fermé.</p>
+
+        <h2>2. Sécurisation et Isolation du Système</h2>
+        <p>La base de données locale est protégée par les mécanismes du système d'exploitation de la machine d'usine. L'accès à la table <code>students</code> et aux logs de présence est strictement restreint au personnel de direction d'établissement dûment authentifié.</p>
+
+        <h2>3. Consentement et Droit des Étudiants</h2>
+        <p>Il incombe à l'établissement client (ex: Universités, Centres de formation) de recueillir l'accord de ses usagers pour l'enrôlement biométrique d'usine, conformément aux règles nationales de protection de la vie privée.</p>
+        
+        <p style="margin-top:40px;"><a href="index.html" style="color: var(--vert-accent); text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Retour au site principal</a></p>
+    </div>
+</body>
+</html>

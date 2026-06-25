@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiPres - Luxury Glass Edition | Gestion Biométrique</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-fingerprint"></i> CertiPres</a>
+            <ul class="nav-links">
+                <li><a href="#features">Technologie</a></li>
+                <li><a href="#pricing">Tarifs & Checkout</a></li>
+                <li><a href="#support">Activation & Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>CertiPres <span class="gradient-text">Luxury Glass Edition</span></h1>
+            <p>Station de scan biométrique par IA locale avec contrôle anti-fraude dynamique. Sécurisez la gestion des présences sans investissement matériel lourd.</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary"><i class="fa-solid fa-credit-card"></i> Voir les Offres & Acheter</a>
+                <a href="https://api.whatsapp.com/send?phone=224612808393&text=Bonjour%20CertiPres,%20je%20souhaite%20avoir%20des%20informations%20sur%20le%20logiciel." target="_blank" class="btn btn-secondary"><i class="fa-brands fa-whatsapp"></i> Support Avant-Vente</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features-section">
+        <h2 class="section-title">Technologie Embarquée de Pointe</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fa-solid fa-brain icon-feat"></i>
+                <h3>IA 100% Locale</h3>
+                <p>Aucune donnée ne transite sur le cloud. Le modèle d'analyse s'exécute directement sur le processeur local pour une confidentialité et une vitesse optimales.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-hand-holding-heart icon-feat"></i>
+                <h3>Contrôle Anti-Triche</h3>
+                <p>Détection de vivacité (Liveness) via MediaPipe. Une interaction dynamique de la main est requise pour bloquer les fraudes par photo.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-file-invoice icon-feat"></i>
+                <h3>Rapports PDF Professionnels</h3>
+                <p>Génération centralisée et automatisée de bilans de présences, de fiches de signatures et de statistiques par cohortes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+        <h2 class="section-title">Grille Tarifaire Annuelle</h2>
+        <p class="section-subtitle">Sélectionnez votre édition pour ouvrir notre passerelle de paiement intégrée et sécurisée.</p>
+        
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Édition Standard</h3>
+                <div class="price">300$ <span>/ an</span></div>
+                <p class="price-desc">Adapté aux petits centres de formation et instituts de taille moyenne.</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 1 PC de Pointage Unique</li>
+                    <li><i class="fa-solid fa-check"></i> Jusqu'à 300 étudiants</li>
+                    <li><i class="fa-solid fa-check"></i> Base SQLite locale isolée</li>
+                    <li><i class="fa-solid fa-check"></i> Support standard sous 48h</li>
+                </ul>
+                <button class="btn-price open-checkout" data-plan="Édition Standard" data-price="300$"><i class="fa-solid fa-cart-shopping"></i> Acheter la Licence</button>
+            </div>
+
+            <div class="price-card featured">
+                <div class="badge">Recommandé</div>
+                <h3>Édition Institutionnelle</h3>
+                <div class="price">800$ <span>/ an</span></div>
+                <p class="price-desc">Idéal pour les grandes universités privées exigeant un déploiement multi-postes.</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Jusqu'à 3 PC en simultané</li>
+                    <li><i class="fa-solid fa-check"></i> Étudiants et Employés illimités</li>
+                    <li><i class="fa-solid fa-check"></i> Rapports avec Logo Personnalisé</li>
+                    <li><i class="fa-solid fa-check"></i> Génération de Clé sous 24h max</li>
+                    <li><i class="fa-solid fa-check"></i> Support Prioritaire WhatsApp</li>
+                </ul>
+                <button class="btn-price open-checkout" data-plan="Édition Institutionnelle" data-price="800$"><i class="fa-solid fa-cart-shopping"></i> Acheter la Licence</button>
+            </div>
+
+            <div class="price-card">
+                <h3>Édition Entreprise</h3>
+                <div class="price">600$ <span>/ an / PC</span></div>
+                <p class="price-desc">Conçu pour le suivi strict des fiches de temps et des accès RH en PME.</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Pointage d'Arrivée / Départ strict</li>
+                    <li><i class="fa-solid fa-check"></i> Logs de présence RH infalsifiables</li>
+                    <li><i class="fa-solid fa-check"></i> Module Anti-Fraude au maximum</li>
+                    <li><i class="fa-solid fa-check"></i> Support dédié sous 24h</li>
+                </ul>
+                <button class="btn-price open-checkout" data-plan="Édition Entreprise" data-price="600$"><i class="fa-solid fa-cart-shopping"></i> Acheter la Licence</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="checkoutModal" class="modal-overlay">
+        <div class="modal-content glass-form">
+            <button id="closeModal" class="close-btn">&times;</button>
+            
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-shield-halved"></i> Passerelle de Paiement Sécurisée</h2>
+                <p>Plan sélectionné : <span id="modal-plan-name" style="color: var(--vert-accent); font-weight: bold;">-</span> (<span id="modal-plan-price" style="color: var(--bleu-neon);">0$</span>)</p>
+            </div>
+
+            <div class="payment-methods">
+                <div class="method-card active" data-method="momo">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <span>Mobile Money</span>
+                </div>
+                <div class="method-card" data-method="card">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>Carte Bancaire</span>
+                </div>
+            </div>
+
+            <form id="momoForm" class="payment-subform">
+                <div class="form-group">
+                    <label>Sélectionnez votre opérateur</label>
+                    <select id="momo-operator" required>
+                        <option value="orange">Orange Money (Guinée)</option>
+                        <option value="mtn">MTN Mobile Money</option>
+                        <option value="wave">Wave</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Numéro de Téléphone Débiteur</label>
+                    <input type="tel" id="momo-phone" required placeholder="Ex: 612 80 83 93">
+                </div>
+                <button type="submit" class="btn-submit btn-pay-final">Payer via Mobile Money</button>
+            </form>
+
+            <form id="cardForm" class="payment-subform" style="display: none;">
+                <div class="form-group">
+                    <label>Nom inscrit sur la carte</label>
+                    <input type="text" placeholder="Ex: Alhousseny Bangoura">
+                </div>
+                <div class="form-group">
+                    <label>Numéro de Carte</label>
+                    <input type="text" maxlength="19" placeholder="4000 1234 5678 9010">
+                </div>
+                <div class="form-grid-half">
+                    <div class="form-group">
+                        <label>Expiration</label>
+                        <input type="text" maxlength="5" placeholder="MM/AA">
+                    </div>
+                    <div class="form-group">
+                        <label>CVC / CVV</label>
+                        <input type="password" maxlength="3" placeholder="123">
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit btn-pay-final">Valider le paiement par Carte</button>
+            </form>
+
+            <div id="payment-loader" style="display: none; text-align: center; padding: 30px;">
+                <div class="spinner"></div>
+                <p style="color: white; margin-top: 20px; font-weight: bold;" id="loader-text">Génération de la demande d'autorisation...</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="support" class="support-section">
+        <h2 class="section-title">Commentaires & Demandes de Support</h2>
+        <p class="section-subtitle">Une question ou une demande d'activation de licence post-paiement ? Notre équipe technique vous répond sous 24h.</p>
+        
+        <div class="support-container">
+            <form id="contactForm" action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST" class="glass-form">
+                
+                <div class="form-group">
+                    <label for="request_type">Nature de votre demande</label>
+                    <select name="Type_Demande" id="request_type" required>
+                        <option value="activation">Activation de Licence (J'ai effectué mon paiement)</option>
+                        <option value="commentaire">Simple avis, commentaire ou question générale</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="client_name">Nom complet ou Établissement</label>
+                    <input type="text" name="Nom_Etablissement" id="client_name" required placeholder="Ex: AFRICAIIM Business School">
+                </div>
+
+                <div class="form-group">
+                    <label for="client_email">Adresse E-mail de contact</label>
+                    <input type="email" name="_replyto" id="client_email" required placeholder="Ex: contact@etablissement.com">
+                </div>
+
+                <div class="form-group id-conditional">
+                    <label for="payment_ref">Référence de Transaction / Identifiant de Paiement</label>
+                    <input type="text" name="Reference_Paiement" id="payment_ref" placeholder="Ex: TX-PRES-XXXXXX (Généré après votre checkout)">
+                </div>
+
+                <div class="form-group id-conditional">
+                    <label for="hardware_id">Votre Hardware ID unique (Affiché sur l'application)</label>
+                    <input type="text" name="Hardware_ID" id="hardware_id" placeholder="Collez le code généré par votre instance CertiPres" style="font-family: monospace; color: #00f2fe;">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Détails de votre message ou retour d'expérience</label>
+                    <textarea name="Message" id="message" rows="5" required placeholder="Saisissez vos commentaires ou les précisions sur votre problème ici..."></textarea>
+                </div>
+                
+                <div id="form-status"></div>
+                
+                <button type="submit" id="btn-submit-form" class="btn-submit">Soumettre le formulaire</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 CertiPres. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="politique.html">Politique de Confidentialité & RGPD</a>
+                <a href="https://api.whatsapp.com/send?phone=224612808393" target="_blank">Assistance Technique Directe</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+/* --- CONFIGURATION DES PARAMÈTRES ET VARIABLES GRAPHIQUES --- */
+:root {
+    --bg-principal: #0b0f19;
+    --bg-carte-glass: rgba(13, 25, 20, 0.65);
+    --frontiere-glass: rgba(16, 185, 129, 0.15);
+    --texte-titre: #ffffff;
+    --texte-secondaire: #94a3b8;
+    --vert-accent: #10b981;
+    --vert-hover: #059669;
+    --bleu-neon: #00f2fe;
+}
+
+/* --- RÉINITIALISATION GÉNÉRALE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texte-secondaire);
+    overflow-x: hidden;
+    line-height: 1.5;
+}
+
+/* --- HEADER & NAVIGATION --- */
+.navbar {
+    background: rgba(11, 15, 25, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--frontiere-glass);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.navbar .logo {
+    color: var(--texte-titre);
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar .logo i {
+    color: var(--vert-accent);
+    margin-right: 8px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--texte-secondaire);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--vert-accent);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    padding: 160px 20px 100px 20px;
+    text-align: center;
+    background: radial-gradient(circle at center, rgba(16, 185, 129, 0.08) 0%, transparent 70%);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: var(--texte-titre);
+    margin-bottom: 20px;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, var(--vert-accent), var(--bleu-neon));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+/* --- COMPOSANTS BOUTONS --- */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+    margin: 5px 10px;
+}
+
+.btn-primary {
+    background-color: var(--vert-accent);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--vert-hover);
+}
+
+.btn-secondary {
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid var(--frontiere-glass);
+}
+
+.btn-secondary:hover {
+    background-color: #334155;
+}
+
+/* --- STRUCTURE DES PAGES ET LAYOUTS --- */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: var(--texte-titre);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    font-size: 14px;
+}
+
+.features-section, .pricing-section, .support-section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Grille Fonctionnalités */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background: var(--bg-carte-glass);
+    border: 1px solid var(--frontiere-glass);
+    backdrop-filter: blur(12px);
+    border-radius: 14px;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.icon-feat {
+    font-size: 40px;
+    color: var(--vert-accent);
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: var(--texte-titre);
+    margin-bottom: 15px;
+}
+
+/* Grille des Prix (Pricing) */
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.price-card {
+    background: var(--bg-carte-glass);
+    border: 1px solid var(--frontiere-glass);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 40px 30px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.price-card.featured {
+    border: 2px solid var(--vert-accent);
+    transform: scale(1.02);
+    background: linear-gradient(145deg, rgba(13, 25, 20, 0.8), rgba(11, 15, 25, 0.9));
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--vert-accent);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.price-card h3 {
+    color: var(--texte-titre);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 42px;
+    color: var(--texte-titre);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.price span {
+    font-size: 16px;
+    color: var(--texte-secondaire);
+}
+
+.price-desc {
+    font-size: 13px;
+    margin-bottom: 30px;
+    min-height: 40px;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 40px;
+    flex-grow: 1;
+}
+
+.price-card ul li {
+    margin-bottom: 12px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price-card ul li i {
+    color: var(--vert-accent);
+}
+
+.btn-price {
+    width: 100%;
+    display: block;
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.price-card.featured .btn-price {
+    background-color: var(--vert-accent);
+}
+
+.price-card.featured .btn-price:hover {
+    background-color: var(--vert-hover);
+}
+
+/* --- INTERFACE DU CHECKOUT MODAL PERSONNALISÉ --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 10, 20, 0.85);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: var(--texte-secondaire);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: white;
+}
+
+.modal-header {
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--frontiere-glass);
+    padding-bottom: 15px;
+}
+
+.modal-header h2 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.modal-header h2 i {
+    color: var(--vert-accent);
+}
+
+.payment-methods {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.method-card {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.method-card i {
+    font-size: 22px;
+    color: var(--texte-secondaire);
+}
+
+.method-card span {
+    font-size: 13px;
+    color: white;
+    font-weight: 500;
+}
+
+.method-card:hover {
+    background: rgba(16, 185, 129, 0.05);
+}
+
+.method-card.active {
+    border-color: var(--vert-accent);
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.method-card.active i {
+    color: var(--vert-accent);
+}
+
+.form-grid-half {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-pay-final {
+    background: linear-gradient(45deg, var(--vert-accent), var(--vert-hover));
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border-top-color: var(--vert-accent);
+    margin: 0 auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* --- COMPOSANTS FORMULAIRES VITRINE --- */
+.support-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.glass-form {
+    background: var(--bg-carte-glass);
+    border: 1px solid var(--frontiere-glass);
+    padding: 40px;
+    border-radius: 14px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--texte-titre);
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group textarea, .form-group select {
+    width: 100%;
+    background-color: #111625;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 12px;
+    color: white;
+    font-size: 14px;
+}
+
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--vert-accent);
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--vert-accent);
+    color: white;
+    border: none;
+    padding: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 15px;
+}
+
+.btn-submit:hover {
+    background-color: var(--vert-hover);
+}
+
+#form-status {
+    margin-bottom: 15px; 
+    padding: 12px; 
+    border-radius: 6px; 
+    display: none; 
+    font-size: 14px; 
+    font-weight: bold;
+    text-align: center;
+}
+
+/* --- FOOTER --- */
+.footer {
+    border-top: 1px solid var(--frontiere-glass);
+    padding: 30px 20px;
+    margin-top: 60px;
+    background-color: #080b12;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    color: var(--texte-secondaire);
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.footer-links a:hover {
+    color: var(--vert-accent);
+}
